@@ -1,0 +1,21 @@
+[package]
+name = "proxyrotator"
+version = "0.1.0"
+edition = "2024"
+description = "Fast rotating HTTP/HTTPS proxy on localhost, fed by public proxy lists"
+license = "MIT"
+publish = false
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+
+[dependencies]
+anyhow = "1.0.105"
+arc-swap = "1.9.5"
+ratatui = "0.30.2"
+rustls = { version = "0.23.48", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+tokio = { version = "1.54.1", features = ["full"] }
+ureq = { version = "3.6.0", default-features = false, features = ["rustls-no-provider", "rustls-webpki-roots"] }
+webpki-roots = "1.0.12"

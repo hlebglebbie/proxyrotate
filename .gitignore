@@ -1,0 +1,16 @@
+# Build artifacts
+/target
+
+# Local editor and tooling state
+.mimocode/
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Rust backup files
+**/*.rs.bk
